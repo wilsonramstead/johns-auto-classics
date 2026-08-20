@@ -1,0 +1,914 @@
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John's Auto &amp; Classics | Auto Repair &amp; Classic Car Service in Lakeland, FL</title>
+<meta name="description" content="John's Auto &amp; Classics is a Lakeland, FL repair shop for classic cars and daily drivers alike — diagnostics, engine and mechanical repair, body, fiberglass and welding. Rated 4.9 on Google. Call (863) 450-8503.">
+<meta name="author" content="John's Auto &amp; Classics">
+<meta name="theme-color" content="#0b2519">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="John's Auto &amp; Classics | Auto Repair &amp; Classic Car Service in Lakeland, FL">
+<meta property="og:description" content="Classic cars and daily drivers, done right. Diagnostics, engine work, body, fiberglass and welding in Lakeland, FL. Rated 4.9 across 106 Google reviews. Call (863) 450-8503.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wilsoninnovations.net/johns-auto-classics/">
+<meta property="og:image" content="https://wilsoninnovations.net/johns-auto-classics/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="John's Auto &amp; Classics | Lakeland, FL">
+<meta name="twitter:description" content="Classic cars and daily drivers, done right. Rated 4.9 on Google. Call (863) 450-8503.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/johns-auto-classics/assets/og.jpg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Albert+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "John's Auto & Classics",
+  "image": "https://wilsoninnovations.net/johns-auto-classics/assets/og.jpg",
+  "url": "https://wilsoninnovations.net/johns-auto-classics/",
+  "telephone": "+18634508503",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1230 Banana Rd",
+    "addressLocality": "Lakeland",
+    "addressRegion": "FL",
+    "postalCode": "33810",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Lakeland, FL" },
+    { "@type": "AdministrativeArea", "name": "Polk County, FL" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "106"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Friday"], "opens": "08:00", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday"], "opens": "08:00", "closes": "16:00" }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    /* warm cream + vintage racing green + chrome silver */
+    --green:#1c5b41;
+    --green-deep:#124030;
+    --green-ink:#0b2519;
+    --green-bright:#2f8560;
+    --green-glow:#6fd5a4;
+    --green-soft:#e3efe8;
+    --green-tint:#eef5f0;
+    --cream:#f3ead9;
+    --cream-2:#faf4e9;
+    --paper:#fdfbf7;
+    --white:#ffffff;
+    --chrome:#b7c1c3;
+    --chrome-lite:#eef1f2;
+    --chrome-mid:#d3dadb;
+    --chrome-deep:#8b9699;
+    --ink:#16211c;
+    --muted:#5b6961;
+    --slate:#3a4c44;
+    --amber:#d9a441;
+    --line:rgba(18,64,48,.13);
+    --line-strong:rgba(18,64,48,.24);
+    --line-cream:#e4d9c3;
+    --shadow:0 22px 50px -26px rgba(11,37,25,.46);
+    --shadow-sm:0 10px 24px -15px rgba(11,37,25,.42);
+    --maxw:1180px;
+    --radius:14px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+    --chrome-grad:linear-gradient(150deg,#f4f7f7 0%,#dfe5e6 38%,#b9c3c5 68%,#e8edee 100%);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:clip}
+  body{
+    margin:0;
+    font-family:"Albert Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  p{margin:0;overflow-wrap:break-word}
+
+  h1,h2,h3,h4{
+    font-family:"Spectral",Georgia,"Times New Roman",serif;
+    line-height:1.09;
+    margin:0;
+    font-weight:600;
+    color:var(--green-ink);
+    overflow-wrap:break-word;
+    text-wrap:balance;
+  }
+  h2{font-size:clamp(1.9rem,3.4vw,3.35rem);letter-spacing:-.022em}
+  h3{font-size:1.24rem;line-height:1.22;letter-spacing:-.012em}
+  h1{letter-spacing:-.026em}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:clamp(20px,5vw,44px);padding-right:clamp(20px,5vw,44px)}
+  section{padding-top:clamp(60px,9vw,114px);padding-bottom:clamp(60px,9vw,114px)}
+
+  .eyebrow{
+    font-family:"Albert Sans",sans-serif;
+    text-transform:uppercase;
+    letter-spacing:.17em;
+    font-size:.71rem;
+    font-weight:700;
+    color:var(--green);
+    margin-bottom:14px;
+    display:flex;align-items:center;gap:11px;
+  }
+  .eyebrow::before{content:"";width:30px;height:3px;background:var(--chrome-grad);border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(18,64,48,.12)}
+  .sec-head.center .eyebrow{justify-content:center}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.62em;
+    font-family:"Albert Sans",sans-serif;font-weight:700;font-size:1rem;
+    padding:15px 26px;border-radius:12px;
+    text-decoration:none;cursor:pointer;border:0;position:relative;overflow:hidden;
+    transition:transform .2s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease);
+    line-height:1.1;min-width:0;
+  }
+  .btn svg{width:19px;height:19px;flex:none;transition:transform .2s var(--ease)}
+  .btn-primary{background:var(--green);color:#fff;box-shadow:0 14px 28px -14px rgba(28,91,65,.85), inset 0 0 0 1px rgba(255,255,255,.14)}
+  .btn-primary::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);transform:skewX(-18deg);transition:left .6s var(--ease)}
+  .btn-primary:hover{background:var(--green-deep);transform:translateY(-2px)}
+  .btn-primary:hover::after{left:130%}
+  .btn-primary:hover svg{transform:translateX(3px)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+  .btn .sub{display:block;font-size:.72rem;font-weight:600;letter-spacing:.02em;opacity:.9;line-height:1;margin-top:4px}
+  .btn.stack .txt{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+
+  :focus-visible{outline:3px solid var(--green-bright);outline-offset:3px;border-radius:6px}
+
+  .skip{
+    position:absolute;left:-999px;top:0;background:var(--green-ink);color:#fff;
+    padding:12px 18px;z-index:300;border-radius:0 0 10px 0;font-weight:600;text-decoration:none;
+  }
+  .skip:focus{left:0}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(253,251,247,.92);
+    backdrop-filter:saturate(155%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+  .brand .mark{
+    width:48px;height:48px;flex:none;border-radius:13px;
+    background:linear-gradient(155deg,var(--green),var(--green-deep));display:grid;place-items:center;color:#fff;
+    box-shadow:0 9px 20px -10px rgba(11,37,25,.75), inset 0 0 0 1.6px rgba(255,255,255,.3);
+  }
+  .brand .mark svg{width:29px;height:29px}
+  .brand .bt{min-width:0}
+  .brand b{font-family:"Spectral",serif;font-weight:600;font-size:1.24rem;color:var(--green-ink);letter-spacing:-.022em;line-height:1.08;display:block}
+  .brand span.tag{display:block;font-size:.645rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:3px}
+  .nav-links{display:flex;align-items:center;gap:26px;min-width:0}
+  .nav-links a.link{text-decoration:none;font-weight:500;color:var(--slate);font-size:.95rem}
+  .nav-links a.link:hover{color:var(--green)}
+  .call-btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    background:var(--green);color:#fff;font-weight:700;
+    padding:10px 18px;border-radius:11px;font-size:.95rem;white-space:nowrap;flex:none;
+    transition:background .18s ease,transform .18s ease,box-shadow .18s ease;line-height:1.05;
+    box-shadow:0 11px 22px -12px rgba(28,91,65,.85);
+  }
+  .call-btn:hover{background:var(--green-deep);transform:translateY(-1px)}
+  .call-btn svg{width:17px;height:17px;flex:none}
+  .call-btn .cn{display:flex;flex-direction:column;line-height:1}
+  .call-btn .cn small{font-size:.63rem;opacity:.92;font-weight:600;letter-spacing:.02em;margin-top:3px}
+  @media(max-width:960px){.nav-links a.link{display:none}}
+  @media(max-width:600px){
+    .call-btn .cn{display:none}
+    .call-btn{padding:11px 13px}
+    .call-btn svg{width:19px;height:19px}
+  }
+  @media(max-width:560px){
+    .brand b{font-size:1rem;white-space:normal}
+    .brand span.tag{white-space:normal;font-size:.6rem;letter-spacing:.12em}
+    .brand{gap:10px}
+  }
+  @media(max-width:420px){
+    .brand .mark{width:41px;height:41px}
+    .brand .mark svg{width:25px;height:25px}
+    .brand b{font-size:.95rem}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;display:flex;align-items:center;color:#fff;overflow:hidden;min-height:clamp(560px,86vh,800px)}
+  .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:kb 24s ease-out both}
+  @keyframes kb{from{transform:scale(1.13)}to{transform:scale(1.02)}}
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      linear-gradient(102deg, rgba(8,31,21,.95) 0%, rgba(10,38,26,.87) 46%, rgba(11,42,29,.42) 100%),
+      linear-gradient(0deg, rgba(8,31,21,.66), rgba(8,31,21,0) 48%);
+  }
+  .hero .wrap{padding-top:54px;padding-bottom:54px}
+  .hero-inner{max-width:740px}
+  .badge-since{
+    display:inline-flex;align-items:center;gap:9px;
+    background:rgba(47,133,96,.24);border:1px solid rgba(111,213,164,.5);
+    color:#cdf0dd;font-weight:700;font-size:.715rem;letter-spacing:.13em;text-transform:uppercase;
+    padding:7px 15px;border-radius:999px;
+  }
+  .badge-since svg{width:15px;height:15px;flex:none}
+  .hero h1{
+    color:#fff;font-weight:600;
+    font-size:clamp(2.4rem,5.4vw,3.9rem);
+    letter-spacing:-.03em;margin:18px 0 0;line-height:1.07;max-width:19ch;
+  }
+  .hero h1 em{font-style:italic;font-weight:600;color:#8fe4b8}
+  .hero p.sub{font-size:clamp(1.04rem,2.1vw,1.2rem);margin-top:19px;max-width:50ch;color:rgba(255,255,255,.92)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+  .trust-chip{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:9px 18px;margin-top:24px;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+    backdrop-filter:blur(6px);border-radius:14px;padding:12px 18px;font-size:.91rem;color:rgba(255,255,255,.94);
+  }
+  .trust-chip .stars{color:var(--amber);letter-spacing:1px;font-size:.97rem}
+  .trust-chip b{font-weight:700}
+  .trust-chip .dot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.42)}
+  .trust-chip .live{display:inline-flex;align-items:center;gap:7px;font-weight:600}
+  .trust-chip .live .pulse{width:9px;height:9px;border-radius:50%;background:var(--green-glow);box-shadow:0 0 0 4px rgba(111,213,164,.24)}
+  @media(max-width:520px){.trust-chip .dot{display:none}}
+
+  /* ---------- Trust bar ---------- */
+  .trust{background:var(--green-ink);color:#fff;padding:0;position:relative}
+  .trust::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--chrome-grad);opacity:.85}
+  .trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding-top:27px;padding-bottom:27px}
+  .trust-item{display:flex;align-items:center;gap:13px;padding:6px 10px;min-width:0}
+  .trust-item svg{width:26px;height:26px;flex:none;color:var(--green-glow)}
+  .trust-item b{display:block;font-size:1rem;font-weight:600;line-height:1.16;font-family:"Spectral",serif;color:#fff;letter-spacing:-.01em}
+  .trust-item small{display:block;color:rgba(255,255,255,.7);font-size:.79rem;line-height:1.35}
+  .trust-item .stars{color:var(--amber);font-size:.95rem;letter-spacing:1px}
+  @media(max-width:780px){.trust .wrap{grid-template-columns:repeat(2,1fr);gap:16px}}
+  @media(max-width:400px){.trust .wrap{grid-template-columns:1fr}}
+
+  /* ---------- Section heads ---------- */
+  .sec-head{max-width:690px;margin-bottom:50px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head p{color:var(--muted);margin-top:16px;font-size:1.07rem}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--cream-2);border-top:1px solid var(--line-cream);border-bottom:1px solid var(--line-cream)}
+  .grid{display:grid;gap:20px}
+  .services .grid{grid-template-columns:repeat(3,1fr)}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;box-shadow:var(--shadow-sm);min-width:0;
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s var(--ease);
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+  .card .ico{
+    width:56px;height:56px;border-radius:15px;display:grid;place-items:center;
+    background:var(--chrome-grad);color:var(--green-deep);margin-bottom:18px;
+    box-shadow:inset 0 0 0 1px rgba(18,64,48,.16), 0 6px 14px -10px rgba(11,37,25,.6);
+  }
+  .card .ico svg{width:29px;height:29px}
+  .card h3{margin-bottom:9px}
+  .card p{color:var(--muted);font-size:.97rem}
+  .card ul{list-style:none;margin:15px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+  .card ul li{font-size:.775rem;font-weight:600;color:var(--green-deep);background:var(--green-soft);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+  @media(max-width:940px){.services .grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:580px){.services .grid{grid-template-columns:1fr}}
+
+  /* ---------- Classics feature ---------- */
+  .classics-grid{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(32px,6vw,74px);align-items:center}
+  .classics-grid>*{min-width:0}
+  .cl-media{position:relative}
+  .cl-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:100%;max-height:580px;object-fit:cover}
+  .cl-media .float{
+    position:absolute;left:-12px;bottom:-18px;background:var(--white);
+    border-radius:14px;padding:15px 20px;box-shadow:var(--shadow);border:1px solid var(--line);
+    display:flex;align-items:center;gap:13px;max-width:calc(100% - 24px);
+  }
+  .cl-media .float .yr{font-family:"Spectral",serif;font-weight:600;font-size:1.05rem;color:var(--amber);line-height:1;letter-spacing:1px}
+  .cl-media .float small{color:var(--muted);font-size:.8rem;line-height:1.35;display:block}
+  .cl-media .float small b{color:var(--ink)}
+  .cl-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:2px}
+  .cl-list li{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line);min-width:0}
+  .cl-list li:first-child{border-top:0}
+  .cl-list .n{
+    width:47px;height:47px;flex:none;border-radius:13px;background:linear-gradient(155deg,var(--green),var(--green-deep));color:#fff;
+    display:grid;place-items:center;box-shadow:0 9px 18px -9px rgba(28,91,65,.85), inset 0 0 0 1px rgba(255,255,255,.2);
+  }
+  .cl-list .n svg{width:23px;height:23px}
+  .cl-list h3{font-size:1.12rem;margin-bottom:5px}
+  .cl-list p{color:var(--muted);font-size:.96rem}
+  @media(max-width:880px){.classics-grid{grid-template-columns:1fr}.cl-media{order:-1;max-width:560px}}
+
+  /* ---------- Tagline divider ---------- */
+  .divider{position:relative;color:#fff;overflow:hidden;text-align:center;padding-top:clamp(58px,8vw,96px);padding-bottom:clamp(58px,8vw,96px)}
+  .divider .bg{position:absolute;inset:0;z-index:-2}
+  .divider .bg img{width:100%;height:100%;object-fit:cover}
+  .divider::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(8,31,21,.9),rgba(11,42,29,.93))}
+  .divider .kicker{font-family:"Albert Sans",sans-serif;text-transform:uppercase;letter-spacing:.19em;font-size:.71rem;font-weight:700;color:var(--green-glow);margin-bottom:16px}
+  .divider .flush{
+    font-family:"Spectral",serif;font-style:italic;font-weight:400;color:#fff;
+    font-size:clamp(1.5rem,4.2vw,2.65rem);line-height:1.26;letter-spacing:-.014em;margin:0 auto;max-width:24ch;
+  }
+  .divider .flush b{color:#9aeac1;font-style:italic;font-weight:600}
+  .divider small{display:block;margin-top:18px;color:rgba(255,255,255,.74);font-size:.9rem;letter-spacing:.02em}
+
+  /* ---------- Work / gallery ---------- */
+  .work .sec-head{margin-bottom:44px}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gallery figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);aspect-ratio:4/3;min-width:0}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease)}
+  .gallery figure:hover img{transform:scale(1.07)}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;
+    font-size:.89rem;font-weight:600;color:#fff;
+    background:linear-gradient(0deg,rgba(8,31,21,.88),rgba(8,31,21,0));
+  }
+  @media(max-width:840px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.gallery{grid-template-columns:1fr}}
+
+  /* ---------- Reviews ---------- */
+  .quotes{background:var(--cream);border-top:1px solid var(--line-cream);border-bottom:1px solid var(--line-cream)}
+  .qcols{columns:3 296px;column-gap:20px}
+  .quote{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:27px 26px;box-shadow:var(--shadow-sm);min-width:0;display:block;
+    break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;
+    margin:0 0 20px;
+    transition:transform .25s var(--ease),box-shadow .25s var(--ease);
+  }
+  .quote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .quote .stars{color:var(--amber);letter-spacing:2px;font-size:1.04rem;line-height:1.2}
+  .quote blockquote{margin:13px 0 0;font-size:.99rem;color:var(--ink);line-height:1.62}
+  .quote figcaption{margin-top:17px;display:flex;align-items:center;gap:12px;font-size:.92rem}
+  .quote .av{
+    width:44px;height:44px;flex:none;border-radius:50%;background:linear-gradient(155deg,var(--green),var(--green-deep));color:#fff;
+    display:grid;place-items:center;font-weight:600;font-family:"Spectral",serif;font-size:1.05rem;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);
+  }
+  .quote figcaption b{font-weight:700;display:block;line-height:1.2}
+  .quote figcaption span.role{color:var(--muted);font-size:.79rem}
+  .quote.accent{background:var(--green-ink);border-color:transparent}
+  .quote.accent .stars{color:var(--green-glow)}
+  .quote.accent blockquote{color:#fff;font-family:"Spectral",serif;font-size:1.32rem;line-height:1.32;letter-spacing:-.012em}
+  .quote.accent figcaption{color:rgba(255,255,255,.82);display:block}
+
+  /* ---------- Visit / hours ---------- */
+  .area-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,52px);align-items:stretch}
+  .area-grid>*{min-width:0}
+  .addr-card{
+    background:var(--green-ink);color:#fff;border-radius:var(--radius);padding:clamp(28px,4vw,42px);
+    box-shadow:var(--shadow);position:relative;overflow:hidden;display:flex;flex-direction:column;
+  }
+  .addr-card h3{color:#fff;font-size:1.5rem;margin-bottom:7px}
+  .addr-card>p{color:rgba(255,255,255,.82)}
+  .pin{display:flex;gap:14px;align-items:flex-start;margin-top:22px}
+  .pin svg{width:25px;height:25px;flex:none;color:var(--green-glow);margin-top:3px}
+  .pin address{font-style:normal;line-height:1.58}
+  .pin address a{color:#9aeac1;text-decoration:none;font-weight:700}
+  .pin address a:hover{text-decoration:underline}
+  .addr-card .maparea{
+    margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+    background:
+      radial-gradient(circle at 34% 44%, rgba(47,133,96,.42), transparent 48%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.055) 0 1px, transparent 1px 26px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.055) 0 1px, transparent 1px 26px),
+      #0f3324;
+    min-height:152px;flex:1 1 auto;position:relative;
+  }
+  .maparea .dot{position:absolute;left:50%;top:55%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:4px}
+  .maparea .dot svg{width:34px;height:34px;color:var(--green-glow);filter:drop-shadow(0 4px 6px rgba(0,0,0,.45))}
+  .maparea .dot b{font-size:.75rem;color:#fff;background:rgba(8,31,21,.82);padding:2px 8px;border-radius:6px;white-space:nowrap;font-family:"Albert Sans",sans-serif}
+  .addr-card .dirs{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+  .addr-card .dirs a{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.9rem;
+    padding:10px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.28);color:#fff;
+    transition:background .18s ease,transform .18s ease;
+  }
+  .addr-card .dirs a:hover{background:rgba(255,255,255,.12);transform:translateY(-1px)}
+  .addr-card .dirs a svg{width:16px;height:16px;flex:none}
+  .info-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(26px,4vw,40px);box-shadow:var(--shadow-sm)}
+  .open-banner{
+    display:flex;align-items:center;gap:12px;background:var(--green);color:#fff;
+    border-radius:12px;padding:16px 18px;margin-bottom:8px;
+  }
+  .open-banner .pulse{width:12px;height:12px;flex:none;border-radius:50%;background:#eafff2;box-shadow:0 0 0 5px rgba(255,255,255,.2)}
+  .open-banner.closed{background:var(--slate)}
+  .open-banner.closed .pulse{background:var(--amber);box-shadow:0 0 0 5px rgba(217,164,65,.24)}
+  .open-banner b{font-family:"Spectral",serif;font-size:1.2rem;line-height:1.1;display:block;color:#fff;font-weight:600}
+  .open-banner small{color:rgba(255,255,255,.9);font-size:.82rem}
+  .hours{list-style:none;margin:20px 0 0;padding:0}
+  .hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:.96rem}
+  .hours li:first-child{border-top:0}
+  .hours li.today{color:var(--green);font-weight:700}
+  .hours li .hv{color:var(--ink);font-weight:600}
+  .hours li.today .hv{color:var(--green)}
+  .hours li .closed{color:var(--muted);font-weight:600}
+  .hours-note{margin-top:16px;font-size:.87rem;color:var(--muted);display:flex;gap:9px;align-items:flex-start}
+  .hours-note svg{width:16px;height:16px;flex:none;color:var(--green);margin-top:4px}
+  .chips{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{background:var(--green-soft);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.81rem;color:var(--slate);font-weight:500}
+  @media(max-width:860px){.area-grid{grid-template-columns:1fr}}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{position:relative;color:#fff;text-align:center;overflow:hidden}
+  .cta-band .bg{position:absolute;inset:0;z-index:-2}
+  .cta-band .bg img{width:100%;height:100%;object-fit:cover}
+  .cta-band::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(8,31,21,.91),rgba(11,42,29,.94))}
+  .cta-band h2{color:#fff;font-size:clamp(2rem,4.8vw,3.3rem)}
+  .cta-band p{color:rgba(255,255,255,.9);font-size:1.09rem;margin:16px auto 0;max-width:50ch}
+  .cta-band .btn{margin-top:30px;font-size:1.08rem;padding:18px 34px}
+  .cta-phone{display:inline-block;font-family:"Spectral",serif;font-weight:600;font-size:clamp(1.7rem,4vw,2.4rem);margin-top:20px;color:#9aeac1;text-decoration:none;letter-spacing:-.02em}
+  .cta-phone:hover{text-decoration:underline}
+  .cta-band .free{margin-top:14px;font-size:.89rem;color:rgba(255,255,255,.76);letter-spacing:.03em}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:#082015;color:rgba(255,255,255,.82);padding-top:64px;padding-bottom:56px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px}
+  .foot-grid>*{min-width:0}
+  .foot-brand .brand b{color:#fff}
+  .foot-brand .brand .tag{color:rgba(255,255,255,.5)}
+  .foot-flush{
+    font-family:"Spectral",serif;font-style:italic;font-weight:400;color:#9aeac1;
+    font-size:1.12rem;margin-top:20px;line-height:1.4;
+  }
+  .foot-brand p.desc{margin-top:12px;max-width:40ch;font-size:.91rem;color:rgba(255,255,255,.62)}
+  footer.site h4{font-family:"Albert Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;font-size:.73rem;color:rgba(255,255,255,.55);margin:0 0 14px;font-weight:700}
+  footer.site a{color:rgba(255,255,255,.85);text-decoration:none}
+  footer.site a:hover{color:#fff;text-decoration:underline}
+  .foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.92rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.83rem;color:rgba(255,255,255,.55)}
+  .foot-bottom a{color:rgba(255,255,255,.72)}
+  @media(max-width:720px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}}
+  @media(max-width:460px){.foot-grid{grid-template-columns:1fr}}
+
+  /* ---------- Reveal (DESIGN.md signature) ---------- */
+  .js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+  .js .reveal.in{opacity:1;transform:none;filter:none}
+  .js .reveal.d1{transition-delay:.1s}
+  .js .reveal.d2{transition-delay:.2s}
+  .js .reveal.d3{transition-delay:.3s}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .js .reveal{opacity:1;transform:none;filter:none;transition:none}
+    .hero-bg img{animation:none;transform:scale(1.02)}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="John's Auto &amp; Classics home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 14.6h1.1M20.3 14.6h1.1"/><path d="M4.4 14.6a1.6 1.6 0 0 1-1.6-1.6v-1.2c0-.7.5-1.3 1.1-1.5l1.9-.5 2.2-3a2.6 2.6 0 0 1 2.1-1h4.9c.8 0 1.6.4 2.1 1l2.2 3 1.9.5c.7.2 1.1.8 1.1 1.5V13a1.6 1.6 0 0 1-1.6 1.6"/><path d="M5.8 10.1h12.4"/><circle cx="7.6" cy="14.9" r="2.1"/><circle cx="16.4" cy="14.9" r="2.1"/><path d="M9.7 14.9h4.6"/></svg>
+      </span>
+      <span class="bt"><b>John's Auto &amp; Classics</b><span class="tag">Auto Repair &middot; Lakeland, FL</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#classics">Classics</a>
+      <a class="link" href="#work">The Work</a>
+      <a class="link" href="#reviews">Reviews</a>
+      <a class="link" href="#visit">Visit</a>
+      <a class="call-btn" href="tel:+18634508503" aria-label="Call John's Auto &amp; Classics at (863) 450-8503">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+        <span class="cn">(863) 450-8503<small>Tap to call</small></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="assets/hero.jpg" alt="">
+    </div>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="badge-since">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Lakeland, FL &middot; Auto Repair &amp; Classics
+        </span>
+        <h1>Classics and daily drivers, <em>done right.</em></h1>
+        <p class="sub">From idle problems and sensor work on the truck you drive to work, to body, fiberglass and welding on a car worth keeping &mdash; John's Auto &amp; Classics has earned 4.9 stars across 106 Google reviews.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary stack" href="tel:+18634508503">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+            <span class="txt">Call (863) 450-8503<span class="sub">Mon&ndash;Fri &middot; 1230 Banana Rd</span></span>
+          </a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
+        </div>
+        <p class="trust-chip">
+          <span><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4.9</b> on Google &middot; 106 reviews</span>
+          <span class="dot" aria-hidden="true"></span>
+          <span class="live"><span class="pulse" aria-hidden="true"></span> Classic &amp; modern vehicles</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="trust" aria-label="Why Lakeland drivers use John's Auto &amp; Classics">
+    <div class="wrap">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6 6.6.6-5 4.4 1.5 6.4L12 16.5 6 19.4l1.5-6.4-5-4.4L9 8Z"/></svg>
+        <div><b>4.9 <span class="stars" aria-hidden="true">&#9733;</span> on Google</b><small>From 106 local reviews</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 14.5h15"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M3 14.5v-1.8c0-.7.4-1.3 1.1-1.5l2-.6 2.2-3.2A2.6 2.6 0 0 1 10.4 6h4.3c.8 0 1.6.4 2.1 1.1l2.1 3.2 2 .6c.7.2 1.1.8 1.1 1.5v1.8"/></svg>
+        <div><b>Classics &amp; Daily Drivers</b><small>Muscle, vintage, air-cooled &amp; modern</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6 4 6v6c0 4.6 3.3 8.3 8 9.4 4.7-1.1 8-4.8 8-9.4V6Z"/><path d="M9 12.2 11 14l4-4.2"/></svg>
+        <div><b>Straight Answers</b><small>&ldquo;Totally honest about everything&rdquo;</small></div>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><b>1230 Banana Rd</b><small>Lakeland, FL 33810</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What the shop handles</p>
+        <h2 id="services-h">One shop for the car you drive and the one you're building.</h2>
+        <p>Diagnostics and mechanical repair on modern vehicles, and the metalwork, patience and know-how an older car needs &mdash; all under the same roof on Banana Road.</p>
+      </div>
+      <div class="grid">
+
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a8.5 8.5 0 0 0-8.5 8.5c0 2 .7 3.8 1.8 5.3h13.4A8.4 8.4 0 0 0 20.5 12 8.5 8.5 0 0 0 12 3.5Z"/><path d="m12 12 4-3.4"/><circle cx="12" cy="12" r="1.4"/></svg></div>
+          <h3>Diagnostics &amp; Drivability</h3>
+          <p>Rough idle, sensors reading out of sync, a fault another shop kept charging for and never found. The cause gets identified first &mdash; then it gets fixed.</p>
+          <ul><li>Idle issues</li><li>Sensor calibration</li><li>Electrical faults</li></ul>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h2.5l1.8-2.2h4.4V10h2.6l2 2h2.2v4.4h-2.6l-1.6 1.8H8.3L6.5 16H4Z"/><path d="M8.7 7.8V5.9h3.9"/><path d="M18.5 12V9.4"/></svg></div>
+          <h3>Engine &amp; Mechanical Repair</h3>
+          <p>Worn valves, failed sensors, and the parts that keep a motor running in sync &mdash; replaced with quality OEM components when that's what the job calls for.</p>
+          <ul><li>Engine repair</li><li>OEM parts</li><li>Recalibration</li></ul>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14.8h18"/><circle cx="7" cy="17.2" r="2.1"/><circle cx="17" cy="17.2" r="2.1"/><path d="M2.6 14.8v-1.9c0-.7.5-1.3 1.1-1.5l2.2-.6 2-3.3A2.7 2.7 0 0 1 10.2 5.2h3.6c.9 0 1.7.5 2.2 1.3l2 3.3 2.3.6c.6.2 1.1.8 1.1 1.5v1.9"/><path d="M8.4 10.6h7.2"/></svg></div>
+          <h3>Classic &amp; Collector Cars</h3>
+          <p>Muscle cars, sixties cruisers and air-cooled classics. Old cars get sorted mechanically and gone through properly, not rushed back out the door.</p>
+          <ul><li>Muscle cars</li><li>Vintage</li><li>Air-cooled</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.6 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.3-.7-.7-2.3Z"/></svg></div>
+          <h3>Body, Fiberglass &amp; Welding</h3>
+          <p>Metalwork, fiberglass repair and welding handled in-house &mdash; the kind of work customers describe as &ldquo;finished to perfection.&rdquo;</p>
+          <ul><li>Bodywork</li><li>Fiberglass</li><li>Welding</li></ul>
+        </article>
+
+        <article class="card reveal d1">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3.6v5M12 15.4v5M3.6 12h5M15.4 12h5"/></svg></div>
+          <h3>Brakes, Steering &amp; Suspension</h3>
+          <p>Front ends rebuilt with new ball joints, links, arms and springs &mdash; the parts that decide whether a car stops straight and tracks true.</p>
+          <ul><li>Brakes</li><li>Front ends</li><li>Suspension</li></ul>
+        </article>
+
+        <article class="card reveal d2">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5V6.4L12 3 3.5 6.4v5.1c0 4.7 3.5 8.5 8.5 9.5 5-1 8.5-4.8 8.5-9.5Z"/><path d="M9.2 12.1 11.4 14l3.7-4"/></svg></div>
+          <h3>Full Vehicle Go-Throughs</h3>
+          <p>Before a car goes back on the road it gets gone over completely &mdash; so it's safe to drive as well as fun to drive.</p>
+          <ul><li>Safety checks</li><li>Pre-trip</li><li>Road-ready</li></ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLASSICS ============ -->
+  <section id="classics" aria-labelledby="classics-h">
+    <div class="wrap classics-grid">
+      <div class="reveal">
+        <p class="eyebrow">The classics half of the name</p>
+        <h2 id="classics-h">An old car needs a shop that actually wants it.</h2>
+        <p style="color:var(--muted);margin-top:16px;font-size:1.05rem">An older car is a different animal &mdash; different parts, different problems, and a lot more patience than plugging in a scanner. At John's Auto &amp; Classics that work sits on the lift right beside the trucks and sedans people drive to work every day, and it's the work the shop is named for.</p>
+        <ul class="cl-list">
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 3.6 7.4v9.2L12 20.8l8.4-4.2V7.4Z"/><path d="M3.6 7.4 12 11.6l8.4-4.2M12 11.6v9.2"/></svg></span>
+            <div><h3>Down to the bare bones</h3><p>Front clips off, engines out, chassis and running gear on the rack &mdash; cars come apart properly and go back together the same way.</p></div>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.6 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.3-.7-.7-2.3Z"/></svg></span>
+            <div><h3>Body, fiberglass and welding in-house</h3><p>&ldquo;John and his crew has done some really great work including body, fiberglass and even welding. Everything they have touched was finished to perfection.&rdquo;</p></div>
+          </li>
+          <li>
+            <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2.8 2.8 5.8 6.4.6-4.8 4.3L17.8 20 12 16.7 6.2 20l1.4-6.5-4.8-4.3 6.4-.6Z"/></svg></span>
+            <div><h3>Show-ready and road-ready</h3><p>Regulars bring theirs in to stay on the road and make the next car show &mdash; from air-cooled Beetles to sixties Fords and Chevy muscle.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="cl-media reveal d1">
+        <img src="assets/classics.jpg" loading="lazy" alt="Classic Chevrolet muscle car up on the rack at John's Auto &amp; Classics with the front clip removed and the engine exposed, while a technician carries a chassis crossmember">
+        <div class="float">
+          <span class="yr" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <div><small>Rated <b>4.9 on Google</b><br>across 106 reviews</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TAGLINE DIVIDER ============ -->
+  <section class="divider" aria-label="What a customer said">
+    <div class="bg" aria-hidden="true"><img loading="lazy" src="assets/divider.jpg" alt=""></div>
+    <div class="wrap">
+      <p class="kicker">In a customer's words</p>
+      <p class="flush">&ldquo;Johnny took my truck and <b>figured it out within minutes.</b> He explained to me the entire process.&rdquo;</p>
+      <small>Charles R. &mdash; Google review</small>
+    </div>
+  </section>
+
+  <!-- ============ WORK / GALLERY ============ -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Around the shop</p>
+        <h2 id="work-h">What's on the lift on Banana Road.</h2>
+        <p>Photos from John's Auto &amp; Classics &mdash; the classics, the customer cars and the details that don't show once the wheels go back on.</p>
+      </div>
+      <div class="gallery">
+        <figure class="reveal"><img loading="lazy" src="assets/work-1.jpg" alt="Black Ford Galaxie parked in the shade on the grass at John's Auto &amp; Classics"><figcaption>Sixties cruisers</figcaption></figure>
+        <figure class="reveal d1"><img loading="lazy" src="assets/work-2.jpg" alt="Patina-finished air-cooled Volkswagen Beetle with a loaded roof rack, parked on the grass outside the shop"><figcaption>Air-cooled classics</figcaption></figure>
+        <figure class="reveal d2"><img loading="lazy" src="assets/work-3.jpg" alt="Close-up of a rebuilt front suspension showing a new ball joint, sway-bar end link, coil spring and brake backing plate"><figcaption>Front ends &amp; suspension</figcaption></figure>
+        <figure class="reveal"><img loading="lazy" src="assets/work-4.jpg" alt="Silver Cadillac Seville STS parked outside the open service bays and lifts at John's Auto &amp; Classics"><figcaption>The shop on Banana Road</figcaption></figure>
+        <figure class="reveal d1"><img loading="lazy" src="assets/work-5.jpg" alt="White BMW 3 Series sedan parked outside the shop after service"><figcaption>Daily drivers welcome</figcaption></figure>
+        <figure class="reveal d2"><img loading="lazy" src="assets/work-6.jpg" alt="Silver Cadillac Seville and other customer vehicles lined up in the lot at John's Auto &amp; Classics"><figcaption>In for service</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="quotes" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What customers say</p>
+        <h2 id="rev-h">4.9 stars, 106 reviews, and not much left to add.</h2>
+        <p>A few of the Google reviews left by Lakeland drivers &mdash; in their own words.</p>
+      </div>
+      <div class="qcols">
+
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;John's auto was a great place to take my dad's Chevelle there. Johnny and Mitch do the best work and were totally honest about everything. Johnny took the time to go over this car completely to make sure my dad was safe but would also have fun when it was finished. I give them a 100 star review and recommend if you need anything automotive done hit up Johnny and staff treat you like family and great service. Thanks again Johnny and Mitch for all your hard work&rdquo;</blockquote>
+          <figcaption><span class="av" aria-hidden="true">B</span><span><b>Bubba H.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;John and his crew has done some really great work including body, fiberglass and even welding. Everything they have touched was finished to perfection. I highly recommend!&rdquo;</blockquote>
+          <figcaption><span class="av" aria-hidden="true">J</span><span><b>Jason C.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote accent reveal d2">
+          <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote><b>4.9</b> out of 5 on Google, across <b>106</b> reviews.</blockquote>
+          <figcaption><span>John's Auto &amp; Classics &middot; Lakeland, FL</span></figcaption>
+        </figure>
+
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;John and his team saved my son by fixing his car late on Friday evening after breaking down on the highway on his way home from college. I felt so helpless, but John told us exactly what to do to even though I was three hours away! Although closing time had passed, John waited for my son to arrive. I can't say enough about this amazing local business. He fixed his car on the spot saving us thousands.&rdquo;</blockquote>
+          <figcaption><span class="av" aria-hidden="true">S</span><span><b>Sunnie P.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d1">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Great guys at John's Auto, friendly and always able to squeeze me in and help me keep my classic VW beetle going for the next car show.&rdquo;</blockquote>
+          <figcaption><span class="av" aria-hidden="true">B</span><span><b>Billy H.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+        <figure class="quote reveal d2">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Took my 2000 gmc 1500 5.3l to johnny for idle issues and uncalibrated sensors. Went to several other local shops and they all gave me the run around and kept charging me without fixing the problem. Johnny took my truck and figured it out within minutes. He explained to me the entire process. He took out that junk IAC valve and replaced it with an oem ac delco one he had at the shop. He then recalibrated my sensors so everything was working in sync with one another. My truck idles and runs better than it ever has!&hellip;&rdquo;</blockquote>
+          <figcaption><span class="av" aria-hidden="true">C</span><span><b>Charles R.</b><span class="role">Google review</span></span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT / HOURS ============ -->
+  <section id="visit" aria-labelledby="area-h">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-bottom:42px">
+        <p class="eyebrow">Hours &amp; location</p>
+        <h2 id="area-h">Find the shop on Banana Road.</h2>
+      </div>
+      <div class="area-grid">
+
+        <div class="addr-card reveal">
+          <h3>John's Auto &amp; Classics</h3>
+          <p>Give the shop a call and tell them what the car is doing &mdash; classic or daily driver, it's the same phone number.</p>
+          <div class="pin">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+            <address>
+              <a href="tel:+18634508503">(863) 450-8503</a><br>
+              1230 Banana Rd<br>
+              Lakeland, FL 33810
+            </address>
+          </div>
+          <div class="maparea" aria-hidden="true">
+            <div class="dot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <b>1230 Banana Rd, Lakeland</b>
+            </div>
+          </div>
+          <div class="dirs">
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1230+Banana+Rd%2C+Lakeland%2C+FL+33810" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-8-8 18-2-8Z"/></svg>
+              Get directions
+            </a>
+            <a href="sms:+18634508503">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.5 9.5 0 0 1-2.8-.4L3 21l1.6-4.5A8.2 8.2 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4Z"/></svg>
+              Text (863) 450-8503
+            </a>
+          </div>
+        </div>
+
+        <div class="info-card reveal d1">
+          <div class="open-banner" id="open-banner">
+            <span class="pulse" aria-hidden="true"></span>
+            <span><b id="open-title">Shop Hours</b><small id="open-sub">Monday&ndash;Friday, closed weekends</small></span>
+          </div>
+          <ul class="hours" aria-label="Hours of operation">
+            <li data-day="1"><span>Monday</span><span class="hv">8:00 AM &ndash; 5:30 PM</span></li>
+            <li data-day="2"><span>Tuesday</span><span class="hv">8:00 AM &ndash; 4:00 PM</span></li>
+            <li data-day="3"><span>Wednesday</span><span class="hv">8:00 AM &ndash; 5:30 PM</span></li>
+            <li data-day="4"><span>Thursday</span><span class="hv">8:00 AM &ndash; 4:00 PM</span></li>
+            <li data-day="5"><span>Friday</span><span class="hv">8:00 AM &ndash; 5:30 PM</span></li>
+            <li data-day="6"><span>Saturday</span><span class="closed">Closed</span></li>
+            <li data-day="0"><span>Sunday</span><span class="closed">Closed</span></li>
+          </ul>
+          <p class="hours-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.6v5l3 2"/></svg>
+            Hours can vary depending on what's in the shop &mdash; it's always worth a quick call before you head over.
+          </p>
+          <p class="eyebrow" style="margin:26px 0 0">What comes through the doors</p>
+          <div class="chips">
+            <span>Classic &amp; muscle</span><span>Air-cooled VW</span><span>Trucks</span><span>Sedans &amp; SUVs</span><span>Daily drivers</span><span>Project cars</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section class="cta-band" aria-labelledby="cta-h">
+    <div class="bg" aria-hidden="true"><img loading="lazy" src="assets/cta.jpg" alt=""></div>
+    <div class="wrap">
+      <h2 id="cta-h">Got something that needs sorting out?</h2>
+      <p>A work truck with a fault nobody can find, a family car due for brakes, or a classic that's been sitting too long &mdash; call the shop and talk it through with Johnny.</p>
+      <a class="btn btn-primary" href="tel:+18634508503">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2Z"/></svg>
+        Call John's Auto &amp; Classics
+      </a>
+      <a class="cta-phone" href="tel:+18634508503">(863) 450-8503</a>
+      <p class="free">Mon&ndash;Fri &middot; 1230 Banana Rd, Lakeland, FL 33810 &middot; Closed Saturday &amp; Sunday</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 14.6h1.1M20.3 14.6h1.1"/><path d="M4.4 14.6a1.6 1.6 0 0 1-1.6-1.6v-1.2c0-.7.5-1.3 1.1-1.5l1.9-.5 2.2-3a2.6 2.6 0 0 1 2.1-1h4.9c.8 0 1.6.4 2.1 1l2.2 3 1.9.5c.7.2 1.1.8 1.1 1.5V13a1.6 1.6 0 0 1-1.6 1.6"/><path d="M5.8 10.1h12.4"/><circle cx="7.6" cy="14.9" r="2.1"/><circle cx="16.4" cy="14.9" r="2.1"/><path d="M9.7 14.9h4.6"/></svg>
+          </span>
+          <span class="bt"><b>John's Auto &amp; Classics</b><span class="tag">Auto Repair &middot; Lakeland, FL</span></span>
+        </div>
+        <p class="foot-flush">&ldquo;Treat you like family and great service.&rdquo;</p>
+        <p class="desc">Auto repair and classic car service in Lakeland, Florida &mdash; diagnostics, engine and mechanical work, brakes and front ends, plus body, fiberglass and welding.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+18634508503">(863) 450-8503</a></li>
+          <li>1230 Banana Rd<br>Lakeland, FL 33810</li>
+          <li>Mon, Wed, Fri &middot; 8 AM &ndash; 5:30 PM</li>
+          <li>Tue &amp; Thu &middot; 8 AM &ndash; 4 PM</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Diagnostics &amp; Drivability</a></li>
+          <li><a href="#services">Engine &amp; Mechanical Repair</a></li>
+          <li><a href="#classics">Classic &amp; Collector Cars</a></li>
+          <li><a href="#services">Body, Fiberglass &amp; Welding</a></li>
+          <li><a href="#services">Brakes, Steering &amp; Suspension</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="yr">2026</span> John's Auto &amp; Classics. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Enable JS-only reveal styling
+  document.documentElement.classList.add('js');
+
+  // Current year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Highlight today's hours row + set open/closed banner
+  (function(){
+    var now = new Date();
+    var day = now.getDay(); // 0 Sun ... 6 Sat
+    var li = document.querySelector('.hours li[data-day="'+day+'"]');
+    if(li){ li.classList.add('today'); }
+
+    // minutes from midnight per day (Mon/Wed/Fri 8:00-17:30, Tue/Thu 8:00-16:00)
+    var sched = { 1:[480,1050], 2:[480,960], 3:[480,1050], 4:[480,960], 5:[480,1050] };
+    var mins = now.getHours()*60 + now.getMinutes();
+    var todayHrs = sched[day];
+    var open = todayHrs && mins >= todayHrs[0] && mins < todayHrs[1];
+    var banner = document.getElementById('open-banner');
+    var title = document.getElementById('open-title');
+    var sub = document.getElementById('open-sub');
+    if(!banner) return;
+    function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'PM':'AM',hh=h%12||12;return hh+(mm?':'+(mm<10?'0':'')+mm:':00')+' '+ap;}
+    var names={0:'Sunday',1:'Monday',2:'Tuesday',3:'Wednesday',4:'Thursday',5:'Friday',6:'Saturday'};
+    if(open){
+      banner.classList.remove('closed');
+      title.textContent = 'Open Now';
+      sub.textContent = 'Closes ' + fmt(todayHrs[1]) + ' today';
+    } else {
+      banner.classList.add('closed');
+      title.textContent = 'Currently Closed';
+      var msg = 'Opens Monday 8:00 AM';
+      for(var i=0;i<8;i++){
+        var d=(day+i)%7;
+        var h=sched[d];
+        if(!h) continue;
+        if(i===0 && mins<h[0]){ msg='Opens ' + fmt(h[0]) + ' today'; break; }
+        if(i>0){ msg='Opens ' + (i===1?'tomorrow':names[d]) + ' ' + fmt(h[0]); break; }
+      }
+      sub.textContent = msg;
+    }
+  })();
+
+  // Scroll reveal — DESIGN.md signature (pre-trigger rootMargin, momentum safety sweep)
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els = document.querySelectorAll('.reveal');
+    if(reduce || !('IntersectionObserver' in window)){
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0, rootMargin:'0px 0px 12% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+    // momentum-scroll safety sweep: reveal anything already in view
+    setTimeout(function(){
+      els.forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('in'); }
+      });
+    }, 400);
+  })();
+</script>
